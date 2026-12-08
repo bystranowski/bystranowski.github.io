@@ -1,57 +1,57 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'CVnew.blg'
-[78] biber:342> INFO - === Sat Sep 26, 2026, 19:58:02
-[96] Biber.pm:421> INFO - Reading 'CVnew.bcf'
-[169] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[169] Biber.pm:999> INFO - Using all citekeys in bib section 1
-[169] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[169] Biber.pm:999> INFO - Using all citekeys in bib section 2
-[169] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[169] Biber.pm:999> INFO - Using all citekeys in bib section 3
-[169] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[169] Biber.pm:999> INFO - Using all citekeys in bib section 4
-[170] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[170] Biber.pm:999> INFO - Using all citekeys in bib section 5
-[170] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[214] Biber.pm:4487> INFO - Processing section 1
-[226] Biber.pm:4678> INFO - Looking for bibtex file 'pubs.bib' for section 1
-[227] bibtex.pm:1713> INFO - LaTeX decoding ...
-[246] bibtex.pm:1519> INFO - Found BibTeX data source 'pubs.bib'
-[444] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[444] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[444] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
-[444] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[470] Biber.pm:4487> INFO - Processing section 2
-[470] Biber.pm:4678> INFO - Looking for bibtex file 'proceedings.bib' for section 2
-[471] bibtex.pm:1713> INFO - LaTeX decoding ...
-[475] bibtex.pm:1519> INFO - Found BibTeX data source 'proceedings.bib'
-[512] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[512] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[512] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
-[512] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[517] Biber.pm:4487> INFO - Processing section 3
-[517] Biber.pm:4678> INFO - Looking for bibtex file 'chapters.bib' for section 3
-[518] bibtex.pm:1713> INFO - LaTeX decoding ...
-[525] bibtex.pm:1519> INFO - Found BibTeX data source 'chapters.bib'
-[611] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[611] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[611] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
-[611] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[619] Biber.pm:4487> INFO - Processing section 4
-[620] Biber.pm:4678> INFO - Looking for bibtex file 'comments.bib' for section 4
-[620] bibtex.pm:1713> INFO - LaTeX decoding ...
-[624] bibtex.pm:1519> INFO - Found BibTeX data source 'comments.bib'
-[655] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[655] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[655] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
-[655] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[659] Biber.pm:4487> INFO - Processing section 5
-[659] Biber.pm:4678> INFO - Looking for bibtex file 'edited.bib' for section 5
-[660] bibtex.pm:1713> INFO - LaTeX decoding ...
-[662] bibtex.pm:1519> INFO - Found BibTeX data source 'edited.bib'
-[680] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[680] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[680] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
-[680] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[682] bbl.pm:676> INFO - Writing 'CVnew.bbl' with encoding 'UTF-8'
-[700] bbl.pm:779> INFO - Output to CVnew.bbl
+[81] biber:342> INFO - === Tue Dec  8, 2026, 09:16:37
+[108] Biber.pm:421> INFO - Reading 'CVnew.bcf'
+[193] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[193] Biber.pm:999> INFO - Using all citekeys in bib section 1
+[193] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[193] Biber.pm:999> INFO - Using all citekeys in bib section 2
+[193] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[193] Biber.pm:999> INFO - Using all citekeys in bib section 3
+[193] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[193] Biber.pm:999> INFO - Using all citekeys in bib section 4
+[193] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[193] Biber.pm:999> INFO - Using all citekeys in bib section 5
+[193] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[234] Biber.pm:4487> INFO - Processing section 1
+[248] Biber.pm:4678> INFO - Looking for bibtex file 'pubs.bib' for section 1
+[251] bibtex.pm:1713> INFO - LaTeX decoding ...
+[271] bibtex.pm:1519> INFO - Found BibTeX data source 'pubs.bib'
+[416] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[416] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[416] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[416] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[432] Biber.pm:4487> INFO - Processing section 2
+[432] Biber.pm:4678> INFO - Looking for bibtex file 'proceedings.bib' for section 2
+[433] bibtex.pm:1713> INFO - LaTeX decoding ...
+[436] bibtex.pm:1519> INFO - Found BibTeX data source 'proceedings.bib'
+[458] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[458] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[458] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[458] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[462] Biber.pm:4487> INFO - Processing section 3
+[463] Biber.pm:4678> INFO - Looking for bibtex file 'chapters.bib' for section 3
+[464] bibtex.pm:1713> INFO - LaTeX decoding ...
+[472] bibtex.pm:1519> INFO - Found BibTeX data source 'chapters.bib'
+[537] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[538] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[538] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[538] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[542] Biber.pm:4487> INFO - Processing section 4
+[542] Biber.pm:4678> INFO - Looking for bibtex file 'comments.bib' for section 4
+[543] bibtex.pm:1713> INFO - LaTeX decoding ...
+[545] bibtex.pm:1519> INFO - Found BibTeX data source 'comments.bib'
+[562] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[562] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[562] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[562] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[564] Biber.pm:4487> INFO - Processing section 5
+[564] Biber.pm:4678> INFO - Looking for bibtex file 'edited.bib' for section 5
+[565] bibtex.pm:1713> INFO - LaTeX decoding ...
+[566] bibtex.pm:1519> INFO - Found BibTeX data source 'edited.bib'
+[574] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[574] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[575] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[575] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[576] bbl.pm:676> INFO - Writing 'CVnew.bbl' with encoding 'UTF-8'
+[585] bbl.pm:779> INFO - Output to CVnew.bbl

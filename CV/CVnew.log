@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.9.7)  26 SEP 2026 20:01
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.11.5)  8 DEC 2026 09:16
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -990,7 +990,7 @@ Package logreq Info: Writing requests to 'CVnew.run.xml'.
  ) 
 Here is how much of TeX's memory you used:
  19968 strings out of 469438
- 351820 string characters out of 5468411
+ 351820 string characters out of 5468410
  1217525 words of memory out of 5000000
  48317 multiletter control sequences out of 15000+600000
  676733 words of font info for 80 fonts, out of 8000000 for 9000
@@ -1005,7 +1005,7 @@ m/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texm
 f/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy
 10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy5.pfb></usr/share/texmf/font
 s/type1/public/lm/lmvtt10.pfb>
-Output written on CVnew.pdf (5 pages, 235034 bytes).
+Output written on CVnew.pdf (5 pages, 235326 bytes).
 PDF statistics:
  215 PDF objects out of 1000 (max. 8388607)
  177 compressed objects within 2 object streams
